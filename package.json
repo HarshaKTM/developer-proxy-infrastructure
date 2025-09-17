@@ -1,0 +1,16 @@
+{
+  "name": "socks5-proxy-server",
+  "version": "1.0.0",
+  "description": "A simple SOCKS5 proxy server implementation in Node.js",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["socks5", "proxy", "server", "nodejs"],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
